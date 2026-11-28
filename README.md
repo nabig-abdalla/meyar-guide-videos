@@ -1,2 +1,3 @@
 # meyar-guide-videos
-Published MEYAR user-guide videos (demo data only), taging copies for YouTube upload
+
+نسخ نهائية من دروس «دليل استخدام نظام معيار» قبل رفعها إلى قناة معيار على يوتيوب. كل البيانات الظاهرة وهمية («مدرسة المعاينة»).
